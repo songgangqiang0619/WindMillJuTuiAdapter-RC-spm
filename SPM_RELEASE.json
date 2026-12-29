@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": true,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/064067a88a7751b64c9f8fd975efc90b9af53f1a2e69f7f3023c15c57b6a3e1d/WindMillJuTuiAdapter.xcframework.zip",
+    "filename": "WindMillJuTuiAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "d7a1a4c6244fcdc8f26438a7e1492c04ff9cf0d9963e507c3d90cef061d29a8c",
+      "Sources/JuTuiAdapterSupport/Support.swift": "34c0705f0d066f8fed149ad0ad522a5760806e63df54be62562a0a0c2046af52"
+    },
+    "product": "JuTuiAdapter",
+    "repo": "WindMillJuTuiAdapter-RC-spm",
+    "sha256": "064067a88a7751b64c9f8fd975efc90b9af53f1a2e69f7f3023c15c57b6a3e1d",
+    "tag": "5.12.3",
+    "url": "https://github.com/songgangqiang0619/WindMillJuTuiAdapter-RC-spm.git"
+  },
+  "plan_sha256": "dbe60f9f8710926539650e07405d1c9753ad4eb901e2c6d2350ff6a5499de35a",
+  "sdk_version": "5.12.1",
+  "source_commit": "798dce52cd6521b74353ac69c985fe3240157032",
+  "status": "rc"
+}
