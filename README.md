@@ -1,4 +1,4 @@
-# WindMillJuTuiAdapter-RC-spm
+# WindMillJuTuiAdapter-RC
 
 RC tag `5.12.3` · Product `JuTuiAdapter`.
 
