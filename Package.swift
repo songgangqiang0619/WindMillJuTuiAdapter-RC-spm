@@ -8,11 +8,11 @@ let package = Package(
         .library(name: "JuTuiAdapter", targets: ["JuTuiAdapterSupport"])
     ],
     dependencies: [
-        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC.git", exact: "5.12.3"),
-        .package(url: "https://git.jutuiad.cn/jutuiad/jtadsdk_spm.git", exact: "4.5.6")
+        .package(url: "https://github.com/songgangqiang0619/WindMillSDK-RC.git", exact: "5.12.4"),
+        .package(url: "https://git.jutuiad.cn/jutuiad/jtadsdk_spm.git", exact: "4.6.1")
     ],
     targets: [
-        .binaryTarget(name: "WindMillJuTuiAdapter", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/064067a88a7751b64c9f8fd975efc90b9af53f1a2e69f7f3023c15c57b6a3e1d/WindMillJuTuiAdapter.xcframework.zip", checksum: "064067a88a7751b64c9f8fd975efc90b9af53f1a2e69f7f3023c15c57b6a3e1d"),
+        .binaryTarget(name: "WindMillJuTuiAdapter", url: "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/a2b90bdb67df6f99e2176053c6b77803106283eb551ce94f7d60a31e70e6c71c/WindMillJuTuiAdapter.xcframework.zip", checksum: "a2b90bdb67df6f99e2176053c6b77803106283eb551ce94f7d60a31e70e6c71c"),
         .target(name: "JuTuiAdapterSupport", dependencies: [
             .target(name: "WindMillJuTuiAdapter"),
             .product(name: "ToBidSDK", package: "windmillsdk-rc"),
